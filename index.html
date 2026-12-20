@@ -104,14 +104,14 @@
 
     <div id="status"></div>
 
-    <script>
-            document.getElementById('status').innerText = "GoldHEN 14.04 Aktif Ediliyor...";
-            
-            // Buraya forklayacağınız açık kaynaklı projedeki 
-            // GoldHEN yükleme fonksiyonunu (örneğin: load_goldhen();) ekleyin.
-        }const DEST = "launch.html
-            
-    </script>
+  <script>
+  function startGoldHEN() {
+    document.getElementById('status').innerText = "GoldHEN 14.04 Aktif Ediliyor...";
+    setTimeout(function() {
+      window.location.href = "launch.html";
+    }, 1000);
+  }
+</script>         
     
 </body>
 </html>
